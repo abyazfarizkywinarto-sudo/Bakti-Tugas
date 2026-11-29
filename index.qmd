@@ -1,36 +1,34 @@
 ---
 # title: "Kata Pengantar"
-author: "Bakti Siregar, M.Sc."
+author: "Abyaz Farizky Winarto"
 description: "Deskripsi Singkat"
 ---
 
 # Kata Pengantar {.unnumbered}
 
-Dengan mengucap syukur kepada Tuhan Yang Maha Esa, saya sangat senang dapat mempersembahkan eBook **"Quarto Template"** kepada para pembaca dan pengguna. eBook ini disusun sebagai panduan praktis untuk membantu mahasiswa, dosen, peneliti, serta praktisi dalam memanfaatkan Quarto sebagai salah satu perangkat untuk menyusun, mengelola, dan menerbitkan dokumen secara profesional.
+Dengan mengucap syukur kepada Tuhan Yang Maha Esa, saya sangat senang dapat mempersembahkan eBook “Buku Statistika” kepada para pembaca. eBook ini disusun sebagai panduan praktis untuk membantu mahasiswa, dosen, peneliti, serta praktisi dalam mempelajari dan menerapkan konsep-konsep statistika secara terstruktur dan mudah dipahami.
 
-Quarto merupakan perangkat *open-source scientific and technical publishing* yang memungkinkan pengguna mengintegrasikan teks, kode pemrograman, hasil analisis, visualisasi data, serta berbagai elemen pendukung lainnya ke dalam satu dokumen. Dengan Quarto, proses penulisan dan publikasi dapat dilakukan secara lebih terstruktur, reproducible, dan efisien dalam berbagai format keluaran, seperti HTML, PDF, Microsoft Word, serta format publikasi lainnya.
+Di era yang serba berbasis data saat ini, pemahaman terhadap statistika menjadi keterampilan yang sangat penting dalam mengambil keputusan yang tepat dan objektif. Melalui buku ini, pembaca akan diajak memahami berbagai konsep fundamental hingga lanjutan—mulai dari statistika deskriptif, probabilitas, sampling distribution dan estimasi, pengujian hipotesis, hingga analisis regresi dan penerapannya menggunakan perangkat lunak komputasi statistik.
 
-Contoh sitasi: tuliskan `[@xie2015]` untuk merujuk entri `xie2015` di `references/book.bib`. Pada hasil render, sitasinya tampil seperti ini [@xie2015].
+Materi dalam buku ini disusun secara bertahap dengan pendekatan yang sistematis serta dilengkapi dengan contoh kasus dan ilustrasi agar mudah dipraktikkan, termasuk bagi pembaca yang baru pertama kali mempelajari statistika. Buku ini diharapkan dapat menjadi referensi yang aplikatif dalam mendukung kegiatan perkuliahan, penyusunan tugas akhir, penelitian ilmiah, maupun analisis data di dunia kerja.
 
-Melalui eBook ini, pembaca akan diperkenalkan pada penggunaan template Quarto, mulai dari pengenalan struktur proyek, pengaturan konfigurasi, penulisan dokumen menggunakan Markdown, integrasi kode pemrograman, pengelolaan referensi, hingga proses *rendering* menjadi dokumen yang siap digunakan dan dipublikasikan.
+Saya menyadari bahwa eBook ini masih memiliki ruang untuk penyempurnaan. Oleh karena itu, kritik, saran, dan masukan yang membangun dari para pembaca sangat diharapkan sebagai bahan evaluasi untuk pengembangan edisi berikutnya.
 
-Materi disusun secara bertahap agar mudah dipahami dan dipraktikkan, termasuk oleh pengguna yang baru pertama kali mengenal Quarto. Template dan contoh yang disajikan diharapkan dapat menjadi referensi dalam mengembangkan berbagai kebutuhan dokumentasi akademik, laporan penelitian, modul pembelajaran, buku elektronik, maupun publikasi berbasis data.
+Akhir kata, semoga eBook ini dapat memberikan manfaat nyata, memperluas wawasan, serta memberikan kontribusi positif bagi dunia pendidikan, penelitian, dan pengembangan ilmu pengetahuan.
 
-Saya berharap eBook ini dapat memberikan manfaat nyata dalam mendukung peningkatan literasi digital, produktivitas akademik, dan penerapan praktik penulisan ilmiah yang modern. Lebih dari sekadar panduan teknis, eBook ini diharapkan dapat mendorong pembaca untuk mengeksplorasi berbagai kemampuan Quarto dan mengembangkan template sesuai dengan kebutuhan masing-masing.
-
-Saya menyadari bahwa eBook ini masih memiliki ruang untuk penyempurnaan. Oleh karena itu, kritik, saran, dan masukan dari para pembaca sangat diharapkan sebagai bahan evaluasi untuk pengembangan edisi berikutnya.
-
-Akhir kata, semoga eBook ini dapat menjadi referensi yang bermanfaat dan memberikan kontribusi positif bagi dunia pendidikan, penelitian, dan pengembangan ilmu pengetahuan.
-
-**Bakti Siregar, M.Sc.**  
+**abyazfarizkywinarto**  
 Penulis
 
 
 ## Penulis 
 
-![Foto Bakti Siregar, M.Sc.](images/author/Bakti.png){.author-portrait width=1.5in fig-align="right" fig-pos="H"}
+![Foto Abyaz Farizky Winarto](images/author/abyaz.png){.author-portrait width=1.5in fig-align="right" fig-pos="H"}
 
-**[Bakti Siregar, M.Sc., CDS](https://www.linkedin.com/in/dsciencelabs/)** bekerja sebagai Dosen di Prodi Sains Data Institut Teknologi Sains Bandung. Beliau adalah meraih gelar Magister-nya dari Departemen Matematika Terapan (Applied Mathematics) National Sun Yat Sen University, Taiwan. Selain mengajar beliau juga pernah bekerja sebagai **Data Scientist Freelance** di perusahaan-perusahaan ternama seperti [JNE](https://www.jne.co.id/id/beranda), [Samora Group](https://www.samoragroup.co.id/home/en), [Pertamina](https://www.pertamina.com/), dan saat ini masih aktif sebagai **Data Scientist Freelance** di [PT. Green City Traffic](PT. Green City Traffic). Beliau memiliki antusiasme khusus dalam mengerjakan proyek (mengajar) Big Data Analytics, Machine Learning, Optimisasi, dan Analisis Time Series di bidang keuangan dan investasi. Keahlian utama yang dimilikinya adalah bahasa pemrograman Statistik seperti R Studio dan Python. Beliau juga sudah terbiasa dalam mengaplikasikan sistem basis data MySQL/NoSQL untuk manajemen data, serta mahir dalam menggunakan tools Big Data seperti Spark dan Hadoop. Beberapa project beliau dapat dilihat di link berikut: [Rpubs](https://rpubs.com/dsciencelabs), [Github](https://github.com/dsciencelabs), [Website](https://dsciencelabs.github.io/web/index.html), dan [Kaggle](https://www.kaggle.com/baktisiregar/code). 
+**[Abyaz Farizky Winarto](https://www.linkedin.com/in/dsciencelabs/)** adalah mahasiswa Program Studi Sains Data di Institut Teknologi Sains Bandung (ITSB) dengan NIM 52260020. Saat ini, ia sedang mendalami ilmu statistika, pemrograman, serta analisis data sebagai bagian dari perjalanan akademiknya di bidang sains data.
+
+Memiliki ketertarikan khusus dalam pengolahan data menggunakan bahasa pemrograman statistik seperti R (RStudio/Quarto) dan Python (Jupyter Notebook/VS Code), ia aktif mempelajari berbagai konsep mulai dari statistika deskriptif, probabilitas, sampling distribution, estimasi, hingga inferensi statistik.
+
+Penyusunan eBook ini merupakan bagian dari proyek pembelajaran dan dokumentasi akademik untuk merangkum konsep-konsep statistika secara terstruktur, praktis, dan mudah dipahami oleh sesama mahasiswa maupun pembaca umum.
 
 
 ## Ucapan Terima Kasih 
@@ -48,4 +46,4 @@ Saya berharap Template eBook ini dapat menjadi referensi yang bermanfaat dan mem
 
 Semua masukan dan tanggapan Anda sangat berarti bagi kami untuk memperbaiki Ebook Quarto Template ini kedepannya. Bagi para pembaca/pengguna yang ingin menyampaikan masukan dan tanggapan, dipersilahkan melalui kontak dibawah ini!
 
-**Email:** dsciencelabs@outlook.com
+**Email:** abyazfarizkywinarto@gmail.com
