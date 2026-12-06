@@ -1,1 +1,1 @@
-# Isikan gambar di folder disini
+![alt text](<abyaz farizky winarto.png>)
